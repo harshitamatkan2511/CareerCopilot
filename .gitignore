@@ -1,0 +1,48 @@
+# Environment — never commit real credentials
+.env
+
+# Database files — contain user data
+*.db
+*.db-shm
+*.db-wal
+careercopilot.db
+
+# Vector DB — large binary data
+chroma_store/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Dev/test scripts — not needed in production
+test_*.py
+check_*.py
+run_career_coach.py
+run_explainability.py
+clear_matches.py
+test_pipeline.py
+
+# Gmail OAuth credentials — sensitive
+mcp/gmail_credentials.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Sentence transformers cache — too large
+*.cache/
